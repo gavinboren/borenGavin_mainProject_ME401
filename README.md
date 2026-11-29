@@ -1,1 +1,1 @@
-
+This project evaluates nuclear energy addition and renewable energy for the Idaho power system. Contained in the python file is the code used to evaluate these systems and create figures to be used in the report.
