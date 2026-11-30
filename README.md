@@ -1,1 +1,1 @@
-This project evaluates nuclear energy addition and renewable energy for the Idaho power system. Contained in the python file is the code used to evaluate these systems and create figures to be used in the report. The excel file is the real world data used.
+This project evaluates nuclear energy addition and renewable energy for the Idaho power system. Contained in the python file is the code used to evaluate these systems and create .csv files to make figures with, that are used in the report. The excel file is the real world data used.
